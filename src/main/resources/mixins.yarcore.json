@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "rip.sayori.yarcore.mixin",
+  "refmap": "mixins.yarcore.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "target": "@env(INIT)",
+  "minVersion": "0.8",
+  "mixins": [
+    "MixinEAExperience"
+  ],
+  "injectors": {
+  },
+  "client": [
+  ]
+}
